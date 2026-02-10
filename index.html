@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishi Jagariya Traders Pvt Ltd | IT Solutions & Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0b0e11; color: white; scroll-behavior: smooth; }
+        
+        /* Corporate Color Palette */
+        .brand-gold { color: #FCD535; }
+        .bg-brand-gold { background-color: #FCD535; }
+        .border-brand-gold { border-color: #FCD535; }
+        
+        /* Glassmorphism for Tech Feel */
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .glass-card { background: linear-gradient(145deg, rgba(20,25,30,0.9), rgba(15,20,25,0.95)); border: 1px solid rgba(255,255,255,0.05); }
+        
+        /* Interactive Elements */
+        .glow-hover:hover { 
+            box-shadow: 0 0 25px rgba(252, 213, 53, 0.15); 
+            border-color: rgba(252, 213, 53, 0.3);
+            transform: translateY(-5px);
+        }
+        
+        /* Form Inputs */
+        input, textarea { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); color: white; transition: 0.3s; }
+        input:focus, textarea:focus { border-color: #FCD535; outline: none; background: rgba(255, 255, 255, 0.08); }
+
+        /* Gradient Text */
+        .gradient-text { background: linear-gradient(90deg, #FCD535, #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="overflow-x-hidden text-gray-200">
+
+    <nav class="flex items-center justify-between px-6 md:px-12 py-5 sticky top-0 z-50 glass border-b border-gray-800">
+        <div class="flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+            <div class="w-10 h-10 bg-brand-gold rounded flex items-center justify-center">
+                <i data-lucide="cpu" class="text-black w-6 h-6"></i>
+            </div>
+            <div class="leading-tight">
+                <div class="text-xl font-bold tracking-tight text-white">RISHI JAGARIYA</div>
+                <div class="text-xs text-brand-gold uppercase tracking-widest">Traders Pvt Ltd</div>
+            </div>
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+            <a href="#solutions" class="hover:text-yellow-400 transition">IT Solutions</a>
+            <a href="#hardware" class="hover:text-yellow-400 transition">Hardware</a>
+            <a href="#education" class="hover:text-yellow-400 transition">Education</a>
+            <a href="#about" class="hover:text-yellow-400 transition">About</a>
+        </div>
+        <a href="#contact" class="bg-brand-gold text-black px-6 py-2 rounded font-bold text-sm hover:opacity-90 transition">
+            Contact Us
+        </a>
+    </nav>
+
+    <section class="relative min-h-[85vh] flex flex-col items-center justify-center text-center px-4 bg-[url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center">
+        <div class="absolute inset-0 bg-[#0b0e11]/90"></div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto">
+            <div class="inline-flex items-center gap-2 px-3 py-1 mb-6 border border-yellow-500/30 rounded-full bg-yellow-500/10 text-yellow-500 text-xs font-bold tracking-widest uppercase animate__animated animate__fadeInDown">
+                IT Services & Consultancy
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight animate__animated animate__fadeInDown animate__delay-1s">
+                Advanced <span class="gradient-text">Software & Network</span><br> Infrastructure Solutions
+            </h1>
+            
+            <p class="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto mb-10 animate__animated animate__fadeIn animate__delay-1s">
+                We provide comprehensive IT services, from data center management and hardware procurement to specialized computer education and software development.
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-4 animate__animated animate__fadeInUp animate__delay-2s">
+                <a href="#solutions" class="bg-brand-gold text-black px-8 py-4 rounded font-bold text-lg hover:shadow-[0_0_25px_rgba(252,213,53,0.3)] transition">
+                    Our Services
+                </a>
+                <a href="#contact" class="glass px-8 py-4 rounded font-bold text-lg hover:bg-white hover:text-black transition">
+                    Request Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-24 px-6 md:px-12 bg-[#0b0e11]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Comprehensive <span class="brand-gold">IT Services</span></h2>
+                <p class="text-gray-400 mt-4">Delivering end-to-end technology solutions for modern enterprises.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-xl glow-hover transition duration-300">
+                    <div class="w-14 h-14 bg-blue-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="code-2" class="text-blue-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Software Systems</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Development and maintenance of computer software and assemble data processing systems tailored to business needs.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-xl glow-hover transition duration-300">
+                    <div class="w-14 h-14 bg-purple-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="server" class="text-purple-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Data Center Mgmt</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Offering equipment, solutions, and services for networking, network management, and full-scale data center operations.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-xl glow-hover transition duration-300">
+                    <div class="w-14 h-14 bg-yellow-500/10 rounded-lg flex items-center justify-center mb-6">
+                        <i data-lucide="users" class="text-yellow-400 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">IT Consultancy</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Providing expert consultancy services in software implementation, hardware selection, and digital transformation strategies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hardware" class="py-20 px-6 md:px-12 bg-[#12151a] border-y border-gray-800">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <div class="text-brand-gold font-bold mb-2 uppercase tracking-wide text-sm">Procurement & Supply</div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">Hardware & <br>Telecommunication</h2>
+                <p class="text-gray-400 mb-6">
+                    We specialize in the buying, selling, and dealing of high-performance computing components and telecommunication systems for both domestic use in India and export.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center text-gray-300">
+                        <i data-lucide="check-circle" class="text-brand-gold mr-3 w-5"></i> Tabulating & Accounting Machines
+                    </li>
+                    <li class="flex items-center text-gray-300">
+                        <i data-lucide="check-circle" class="text-brand-gold mr-3 w-5"></i> Network Equipments & Spare Parts
+                    </li>
+                    <li class="flex items-center text-gray-300">
+                        <i data-lucide="check-circle" class="text-brand-gold mr-3 w-5"></i> Computerized Telecom Systems
+                    </li>
+                </ul>
+            </div>
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <div class="glass p-6 rounded-lg text-center hover:bg-white/5 transition">
+                    <i data-lucide="monitor" class="w-10 h-10 mx-auto mb-3 text-gray-300"></i>
+                    <div class="font-bold text-sm">Workstations</div>
+                </div>
+                <div class="glass p-6 rounded-lg text-center hover:bg-white/5 transition">
+                    <i data-lucide="router" class="w-10 h-10 mx-auto mb-3 text-gray-300"></i>
+                    <div class="font-bold text-sm">Networking</div>
+                </div>
+                <div class="glass p-6 rounded-lg text-center hover:bg-white/5 transition">
+                    <i data-lucide="hard-drive" class="w-10 h-10 mx-auto mb-3 text-gray-300"></i>
+                    <div class="font-bold text-sm">Storage</div>
+                </div>
+                <div class="glass p-6 rounded-lg text-center hover:bg-white/5 transition">
+                    <i data-lucide="printer" class="w-10 h-10 mx-auto mb-3 text-gray-300"></i>
+                    <div class="font-bold text-sm">Peripherals</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-24 px-6 md:px-12 bg-[#0b0e11]">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-12 text-white">Technical <span class="brand-gold">Education</span></h2>
+            <div class="glass p-8 rounded-2xl border border-gray-700 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-brand-gold/10 rounded-full blur-3xl"></div>
+                
+                <div class="md:flex items-center gap-8 text-left">
+                    <div class="md:w-1/3 mb-6 md:mb-0">
+                        <div class="w-full h-48 bg-gray-800 rounded-xl flex items-center justify-center">
+                            <i data-lucide="graduation-cap" class="text-brand-gold w-20 h-20"></i>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3">
+                        <h3 class="text-2xl font-bold mb-4">Institutions & Academics</h3>
+                        <p class="text-gray-400 mb-6">
+                            Rishi Jagariya Traders Pvt Ltd is committed to imparting education in computer technology. We establish and manage institutions designed to train the next generation of IT professionals.
+                        </p>
+                        <a href="#contact" class="text-brand-gold font-bold hover:underline flex items-center">
+                            Inquire about training programs <i data-lucide="arrow-right" class="ml-2 w-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 md:px-12 bg-[#161a1e]">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4 text-white">Corporate <span class="brand-gold">Inquiry</span></h2>
+                <p class="text-gray-400">Reach out for hardware quotations, software consultancy, or educational partnerships.</p>
+            </div>
+            
+            <form class="glass p-10 rounded-2xl grid grid-cols-1 md:grid-cols-2 gap-6 shadow-2xl">
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2">Company / Name</label>
+                    <input type="text" class="w-full p-3 rounded-lg bg-[#0b0e11]" placeholder="Enter name">
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2">Email Address</label>
+                    <input type="email" class="w-full p-3 rounded-lg bg-[#0b0e11]" placeholder="name@company.com">
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2">Service Required</label>
+                    <select class="w-full p-3 rounded-lg bg-[#0b0e11] text-gray-300 border border-gray-700 focus:border-yellow-500 outline-none">
+                        <option>Hardware Purchase / Procurement</option>
+                        <option>Software Development</option>
+                        <option>Network & Data Center Services</option>
+                        <option>Educational Services</option>
+                        <option>General Consultancy</option>
+                    </select>
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2">Project Details</label>
+                    <textarea rows="4" class="w-full p-3 rounded-lg bg-[#0b0e11]" placeholder="Describe your requirements..."></textarea>
+                </div>
+                <div class="md:col-span-2">
+                    <button type="button" class="w-full bg-brand-gold text-black font-bold py-4 rounded-lg hover:opacity-90 transition">
+                        Submit Inquiry
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-800 bg-[#080a0c] text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-2xl font-bold mb-2 text-white">RISHI JAGARIYA</div>
+            <div class="text-xs text-gray-500 uppercase tracking-widest mb-6">Traders Private Limited</div>
+            
+            <p class="text-gray-600 text-sm max-w-2xl mx-auto mb-6">
+                Registered to carry on the business of dealing and maintenance of computer software, systems, hardware, and providing consultancy services in India and for export.
+            </p>
+            <p class="text-gray-700 text-xs">© 2025 Rishi Jagariya Traders Private Limited. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
